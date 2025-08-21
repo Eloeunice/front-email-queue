@@ -1,0 +1,47 @@
+body {
+    background-image: url("./images/background\ \(1\).png");
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+
+}
+
+#title {
+    display: inline-block;
+    width: 50%;
+    color: white;
+    font-family: "Figtree", sans-serif;
+    font-weight: 400;
+    font-size: 45px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+#text {
+    display:block;
+    color: white;
+    width: 50%;
+    font-family: "Google Sans Code", monospace;
+    font-optical-sizing: auto;
+}
+
+#buttons{
+    display: block;
+    gap: 10px;
+    padding: 10px;
+    border: 1px solid blue;
+    width: fit-content;
+    margin: 0 auto;
+    justify-content: left;
+}
+
+.button {
+    padding: 8px 16px;
+    cursor: pointer;
+}
