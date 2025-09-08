@@ -1,13 +1,17 @@
 body {
     background-image: url("./images/background\ \(1\).png");
+    background-repeat: no-repeat;   
+    background-size: cover;         
+    background-position: center;
 }
 
 #container {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: center;
-    height: 100vh; 
+    align-items: flex-start;
+    height: 100vh;
+    padding-left: 25%;
 
 }
 
@@ -20,28 +24,44 @@ body {
     font-size: 45px;
     align-items: center;
     justify-content: center;
+    margin: 0px;
 
 }
 
 #text {
-    display:block;
+    display:inline;
     color: white;
     width: 50%;
     font-family: "Google Sans Code", monospace;
     font-optical-sizing: auto;
+    font-size: 25px;
 }
 
 #buttons{
-    display: block;
+    display: flex;
     gap: 10px;
     padding: 10px;
-    border: 1px solid blue;
     width: fit-content;
-    margin: 0 auto;
-    justify-content: left;
+    margin-left: 0;
+    margin-top: 10px;
+    justify-content: flex-start;
 }
 
 .button {
     padding: 8px 16px;
     cursor: pointer;
+    border-radius: 18px;
+    font-size: 20px;
+}
+
+#register {
+    color: white;
+    background: rgba(255, 255, 255, 0.1); ;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+#login{
+    color: #5e1224;
+
 }
