@@ -61,7 +61,32 @@ body {
     -webkit-backdrop-filter: blur(8px);
 }
 
-#login{
-    color: #5e1224;
 
+form {
+    width: 400px;
+    padding: 1em;
+    border: 1px solid #ccc;
+    background-color: white;
+    border-radius: 12px;
+    font-size: 30px;
+    font-family: "Google Sans Code", monospace;
+    gap: 10px;
+    margin-left: 0;
+    margin-top: 20px;
+    justify-content: flex-start;
+}
+
+input {
+    display: block;
+
+}
+
+#submitButton {
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 18px;
+    font-size: 18px;
+    color: #5A262C;
+    background-color:rgba(255, 255, 255, 0.1) ;
+    margin-top: 10px;
 }

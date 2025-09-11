@@ -17,12 +17,19 @@
             <h1 id="call"> Obtenha um Software de Qualidade</h1>
             <p id="text">Não importa a sua necessidade, adaptamos sua realidade á nossa tecnologia de qualidade.Venha saber mais sobre a gente!</p>
         </div>
-            <div id="buttons">
-                <button class="button" id="register"> Registre-se</button>
-                <button class="button" id="login"> Login</button>
+        <form action="sendUserData" method="post">
+            <div>
+                <label for="name">Nome:</label>
+                <input type="text" name="name" id="name">
             </div>
-
-
+             <div>
+                <label for="email">E-mail:</label>
+                <input type="email" name="email" id="email">
+            </div>
+            <div class="button">
+                <button type="submit" id="submitButton">Receber email</button>
+            </div>
+        </form>
     </div>
 
 </body>
