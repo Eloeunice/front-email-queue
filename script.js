@@ -5,7 +5,7 @@ form.addEventListener("submit", async (event) => {
     console.log("Form submitted")
 
 
-    const name = document.getElementById("name").value;
+    const name = document.getElementById("nome").value;
     const email = document.getElementById("email").value;
 
     try {
